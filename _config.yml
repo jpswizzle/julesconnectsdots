@@ -33,6 +33,7 @@ github_username: jpswizzle
 plugins:
 # disabling plugin that renders a set of blog posts?
 # - jekyll-feed
+  - jekyll-paginate
   - jekyll-sitemap
   - jekyll-toc
 
@@ -47,7 +48,7 @@ collections:
     output: true
     permalink: /project/:slug
   drafts:
-    output: true
+    output: false
     permalink: /draft/:slug
 
 # trying to add a 2-col project layout // test 2024.01.31
@@ -75,12 +76,6 @@ defaults:
       type: "projects"
     values:
       layout: "project"
-  -
-    scope:
-      path: ""
-      type: "projects"
-    values:
-      layout: "project_2-col"
 
 
 markdown: kramdown
@@ -106,6 +101,5 @@ paginate_path: "/blog/page-:num/"
 toc:
  min_level: 1
  max_level: 2
- list_class: toc
  list_class: toc__list
  sublist_class: toc__sublist
