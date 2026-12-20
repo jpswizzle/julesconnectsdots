@@ -1,3 +1,5 @@
+@use "mixins" as *;
+
 // - - - - - - - - - - - - - - - - - -
 
 // Structure
@@ -22,17 +24,17 @@
 	grid-gap: 30px;
 
 	&__2-col {
-    @extend .grid;
+    // Also takes on the .grid styles: see the end of css/style.scss.
     grid-template-columns: repeat(2, 1fr);
     }
     
     &__2-col-major-minor {
-		@extend .grid;
+		// Also takes on the .grid styles: see the end of css/style.scss.
 		grid-template-columns: 2fr 1fr; // Main content takes up two-thirds (2/3), Sidebar takes up one-third (1/3)
 	}
 
     &__3-col {
-      @extend .grid;
+      // Also takes on the .grid styles: see the end of css/style.scss.
       grid-template-columns: repeat(3, 1fr);
     }
 

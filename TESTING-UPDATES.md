@@ -62,8 +62,6 @@ bundle exec jekyll serve
 
 Open http://localhost:4000. Press Ctrl+C in Terminal to stop the server. If you change `_config.yml`, stop and restart the server to see the change.
 
-**Expected warnings:** The build prints "DEPRECATION WARNING [import]: Sass @import rules are deprecated". These are only warnings: the site builds fine. They become errors in a future Sass 3.0, so the stylesheets in `css/` and `_sass/` should eventually move from `@import` to `@use`.
-
 ## Testing a gem update
 
 Always do updates on a separate branch, never directly on `main`.

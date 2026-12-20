@@ -1,3 +1,5 @@
+@use "mixins" as *;
+
 // - - - - - - - - - - - - - - - - - -
 
 // Single project
@@ -5,7 +7,7 @@
 // - - - - - - - - - - - - - - - - - -
 
 .page-project {
-  @extend .page-post;
+  // Also takes on all the .page-post styles: see the end of css/style.scss.
 
   .post__subtitle {
     margin-bottom: 48px;
