@@ -1,3 +1,5 @@
+@use "variables" as *;
+
 aside.caseStudy__sidebar {
   // margin: $spatial-scale-02; <-- throws a build error for undefined variable; fix later
   margin: 3rem;

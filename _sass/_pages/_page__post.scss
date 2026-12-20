@@ -1,3 +1,7 @@
+@use "variables" as *;
+@use "mixins" as *;
+@use "../typography";
+
 // - - - - - - - - - - - - - - - - - -
 
 // Single post
@@ -24,7 +28,7 @@
   }
 
   .post__content.highlight-first p:first-child {
-    @extend .subtitle--light;
+    // Also takes on the .subtitle--light styles: see the end of css/style.scss.
     line-height: 36px;
   }
 

@@ -1,3 +1,7 @@
+@use "sass:color";
+@use "variables" as *;
+@use "mixins" as *;
+
 // - - - - - - - - - - - - - - - - - -
 
 // Typography
@@ -111,14 +115,14 @@ h6,
   line-height: $subtitle-lineheight-small;
 
   &--light {
-    @extend .subtitle;
+    // Also takes on the .subtitle styles: see the end of css/style.scss.
     font-weight: $subtitle-weight-regular;
   }
 
   a {
     font-weight: 500;
     text-decoration: none;
-    text-decoration-color: transparentize($color: $accent-color, $amount: 0.8);
+    text-decoration-color: color.adjust($accent-color, $alpha: -0.8);
   }
 
   @include mq(tabletp) {
