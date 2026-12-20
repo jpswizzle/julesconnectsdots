@@ -138,7 +138,7 @@ Overall, my UX Research program set the course for research maturity at Driveway
 3. **Durable process + scalable impact**
    1. Laid the groundwork for ongoing research roadmapping and partnership
    2. Research needs began to be framed from a customer journey perspective, breaking down silos between pods.
-   3. Studies were subsequently run to support multiple journey teams at one time.
+   3. Studies were subsequently run to support multiple pods at one time.
 4. **Effectiveness of Lean hypothesis**
    1. UX Research drove the end-to-end process of the Lean UX hypothesis for the Inventory team
    2. UX Researcher involved PM and designers in study planning, analysis, and synthesis
