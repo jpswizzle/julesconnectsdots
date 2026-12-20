@@ -160,3 +160,12 @@ $carousel-arrow-inset: 16px;
     }
   }
 }
+
+// Carousels whose images have different shapes (set by matchCarouselImageHeights
+// in made.js): every image takes the shortest one's shape, and taller images
+// scale down inside it without cropping
+.owl-carousel.carousel--even-heights .owl-item img {
+  aspect-ratio: var(--carousel-image-ratio);
+  height: auto;
+  object-fit: contain;
+}
