@@ -70,6 +70,8 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+      # Blog is private until it has real posts
+      published: false
   -
     scope:
       path: ""
