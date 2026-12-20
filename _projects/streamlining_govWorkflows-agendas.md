@@ -36,7 +36,7 @@ Its broad product portfolio (prior to a private equity acquisition in late 2016)
 
 #### Value proposition
 
-Peak Agenda Management aimed to tap into sales whitespace, increase competitive advantage, and drastically reduce the time spent building and publishing public meeting agendas (ex: City Council, Planning Committee, etc.).
+Peak Agenda Management aimed to tap into sales whitespace, increase competitive advantage, and drastically reduce the time spent building and publishing public meeting agendas (e.g., city council or planning committee).
 
 From a product strategy standpoint, **Peak was purpose-built** to provide small municipalities with the following benefits:
 
@@ -45,9 +45,9 @@ From a product strategy standpoint, **Peak was purpose-built** to provide small 
 * **Easy setup and administration:** Enable customer admins to quickly configure Peak and get their team up and running in less than a day.
 * **No upfront professional services costs:** Eliminate the need for solution engineering and upfront professional services engagement.
 
-### The Team
+### The team
 
-As Manager of User Experience, I led my small-but-mighty team in a player-coach role. The UX team comprised a junior UI designer, a UX Strategist, and a Lead UX Researcher.
+As Manager of User Experience, I led my small-but-mighty team in a player-coach role. The UX team comprised a junior UI designer, a UX strategist, and a lead UX researcher.
 
 In addition to people management, I was responsible for research, end-to-end product design, and content development.
 
@@ -63,7 +63,7 @@ Leveraging foundational user discovery and an early-stage design system, I ran a
 
 * In every sprint we conducted research, ideated, iterated, and aligned with Product and Engineering via product consultations and feasibility reviews.
 * I owned and guided UX research (including contextual inquiry), socialized findings,&nbsp; and made recommendations.
-* I collaborated closely with my UX Strategist, Matt B. to translate complex requirements into concepts, wireframes, prototypes, and high-fi designs.
+* I collaborated closely with our UX strategist, Matt B., to translate complex requirements into concepts, wireframes, prototypes, and high-fi designs.
 
 Our design sprint process and strong cross-functional partnerships **enabled us to regularly deliver high-quality designs in pace with Engineering's 2-week sprint cadence**.
 
@@ -78,13 +78,13 @@ We launched Peak in September 2015, **in the span of 7 months**.
 Peak's intuitive Admin console—designed entirely by my team and me—enabled quick and easy self-service setup for both admins and other users.
 
 * **Reduced training and onboarding time by 90%:** With Peak, we reduced training required *from 10 days to less than 1 day,* compared to the legacy product.
-* **Intuitive Admin set up:** A town clerk in Nevada was able to set up the Admin console *in just 2 hours without any training*.
+* **Intuitive Admin setup:** A town clerk in Nevada was able to set up the Admin console *in just 2 hours without any training*.
 * **Reduced operational overhead for Granicus:**&nbsp; The self-service onboarding freed up bandwidth for Professional Services to focus on complex engagements with larger customers.
 
 ### Achievements
 
 * **DesignOps:** I extended our UX runway from less than 2 weeks to over 2 months via cross-functional partnership, UX backlog management, and design sprints.
-* **Design durability:** The popover menu I designed is still in use today, as evidenced by [this Granicus knowledge base article](https://support.granicus.com/s/article/Generating-Agenda-Item-Packets-in-Peak?language=en_US&amp;c=govMeetings%20Suite&amp;p=Peak){: target="_blank" rel="noreferrer nofollow noopener"}. I took the screenshots under "Designing the UI" (below), from the embedded video.
+* **Design durability:** The popover menu I designed was still in use as of 2024, as evidenced by [this Granicus knowledge base article](https://support.granicus.com/s/article/Generating-Agenda-Item-Packets-in-Peak?language=en_US&amp;c=govMeetings%20Suite&amp;p=Peak){: target="_blank" rel="noreferrer nofollow noopener"}. The screenshots under "Designing the UI" (below) come from the embedded video.
 
 ## The agile design journey
 

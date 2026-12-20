@@ -60,19 +60,19 @@ When I joined Transamerica, the User Experience (UX) team comprised 18 members. 
 
 * 3 Product Designers
 * 1 UX Researcher
-* 1 UX Producer
+* 1 DesignOps Producer
 * 2 Product Owners
 * 2 Scrum teams
 
 ### Key results
 
 * Onboarded **7,760 financial professionals within 3 months** of launch and **139,912 new policyholder-users** in the first calendar year&nbsp;
-* **Increased efficiency of analytics implementation by ~33%** by partnering with UX Producer to involve analytics partners earlier&nbsp;
-* **Reduced reactivity and thrash by ~20%** by starting biweekly PDE leadership meetings to anticipate and proactively solve problems
+* **Increased efficiency of analytics implementation by ~33%** by partnering with our DesignOps producer to involve analytics partners earlier&nbsp;
+* **Reduced reactivity and thrash by ~20%** by starting biweekly product, design, and engineering (PDE) leadership meetings to anticipate and proactively solve problems
 * **Increased designer velocity by ~25%** by increasing focus: launching design sprints, design intake brief, and design definition of ready
 * **Increased designer capacity by 10%** by involving Legal and Compliance earlier in the product design process&nbsp;
 
-## The Journey
+## The journey
 
 When I joined Transamerica in October 2019, the 2 Product Owners and scrum teams were under pressure to deliver the very first release of the Agent + Advisor portal. Tension was high, and there were several significant technical hurdles.
 
@@ -87,11 +87,11 @@ At this time, the 3 designers reporting to me had been operating with little ove
 
 ### Desired user outcomes
 
-"As a Financial Professional, I want to…
+*As a Financial Professional, I want to…*
 
-* **Easily manage my book of business** in a single portal
-* **Spend less time on admin** and more time building relationships with and selling to my clients
-* **Sell more Transamerica policies**
+* ***Easily manage my book of business*** *in a single portal*
+* ***Spend less time on admin*** *and more time building relationships with and selling to my clients*
+* ***Sell more Transamerica policies***
 
 ### Overcoming challenges and advancing UX maturity
 
@@ -99,7 +99,7 @@ Transamerica's digital transformation effort posed 2 levels of challenges. The f
 
 #### Cross-cutting challenges
 
-All Transamerica technology teams across the business shared faced the same challenges:
+All Transamerica technology teams across the business faced the same challenges:
 
 * working within an immature SDLC and product function
 * partnering with Product Owners who were strongly aligned to Sales and Operations objectives
@@ -115,9 +115,9 @@ On top of this, the UX team encountered design-specific challenges:
 
 ### Setting designers up for success
 
-I took a **multi-prong approach** to ensure my design team would have **sufficient information at the start of every project** and **reliable collaboration touchpoints** with our 2 product owners.
+I took a **multipronged approach** to ensure my design team would have **sufficient information at the start of every project** and **reliable collaboration touchpoints** with our 2 product owners.
 
-Working arm-in-arm with my team's digital producer, we set out to improve:
+Working arm-in-arm with my team's DesignOps producer, we set out to improve:
 
 1. **Alignment** on design decisions for the 2 experiences
 2. **Collaboration** with product and engineering partners
@@ -138,7 +138,7 @@ We also began running 2-week "scrumban"-style design sprints, and I acted as the
 
 The biggest barrier to designer success was weak partnership with our 2 product owners (P.O.s). Like so many product people, they had full calendars, too much on their plates, and too many stakeholder cooks in their kitchen.
 
-For us as a design team, it seemed that collaborating with UX was less of a priority. This was underscored by the fact that UX reported up through a very traditionally structured Marketing department. My design team consistently felt misunderstood and underappreciated.
+To our design team, it seemed that collaborating with UX was a low priority for them. This was underscored by the fact that UX reported up through a very traditionally structured Marketing department. My design team consistently felt misunderstood and underappreciated.
 
 In my role as product design manager, I first prioritized increasing transparency and alignment between my team and product and cross-functional partners. I achieved stronger product-UX partnerships in my first 3 months by initiating design-specific ceremonies that increased visibility and trust.
 
@@ -160,7 +160,7 @@ The typical hand-off from our P.O.s took the form of a brief demo of the legacy 
 
 As a design team, we knew that we needed to understand use cases and business operations to make informed design decisions. While the use cases were in part supplemented by UX research, the business context often came too late in the design process.
 
-To address this problem, I collaborated with my digital producer to introduce and socialize an inception brief.
+To address this problem, I collaborated with my DesignOps producer to introduce and socialize an inception brief.
 
 #### Introducing the inception brief
 
@@ -174,9 +174,9 @@ The inception brief served as a standard template that encompassed the informati
 * When is development targeted to start?
 * Who are the key subject matter experts (SMEs) we should consult early in our design process?
 
-It also included a Madlib-style template for a problem statement, as well as sections to define risks, dependencies, and success metrics for the business and for users.
+It also included a Mad Libs–style template for a problem statement, as well as sections to define risks, dependencies, and success metrics for the business and for users.
 
-To accompany the inception brief, I established a Design "Definition of Ready," which quickly proved to improve the clarity of information designers received for new projects, including clarity of scope, priority, and design requirements.
+To accompany the inception brief, I established a Design "Definition of Ready," which quickly improved the clarity of information designers received for new projects, including clarity of scope, priority, and design requirements.
 
 ### Launch
 
@@ -192,7 +192,7 @@ The new portal experience resulted in streamlined workflows for financial profes
 
 ### DesignOps impact
 
-* **Increased efficiency of analytics implementation by ~33%** by partnering with UX Producer to involve analytics partners earlier&nbsp;
+* **Increased efficiency of analytics implementation by ~33%** by partnering with our DesignOps producer to involve analytics partners earlier&nbsp;
 * **Reduced reactivity and thrash by ~20%** by starting biweekly PDE leadership meetings to anticipate and proactively solve problems
 * **Increased designer velocity by ~25%** by increasing focus: launching design sprints, design intake brief, and design definition of ready
 * **Increased designer capacity by 10%** by involving Legal and Compliance earlier in the product design process&nbsp;
@@ -207,8 +207,8 @@ They could now manage their book of business and service policies or investments
 
 | Timeframe | Total Users | New Users | Metrics |
 | --- | --- | --- | --- |
-| first 3 months | 7,760 | 7,760 | \+2586 new users/month (avg) |
-| 2020 | 36,468 | 34,054 | \+2838 new users/month (avg) |
+| first 3 months | 7,760 | 7,760 | \+2,586 new users/month (avg) |
+| 2020 | 36,468 | 34,054 | \+2,838 new users/month (avg) |
 | 2021 | 45,064 | 42,929 | \+23.6% total users YoY |
 
 #### User adoption: Policyholders
@@ -220,11 +220,11 @@ They could now manage their book of business and service policies or investments
 | 2020 | 0 | 0 | \- |
 | 2021 | 149,228 | 139,912 | \+11,659 new users/month (avg) |
 
-My leadership led to stronger cross-functional partnerships and a more modernized digital platform for Transamerica. The new portal enabled advisors, agents, and clients to more easily find and interact with policy and investment information.
+My leadership resulted in stronger cross-functional partnerships and a more modernized digital platform for Transamerica. The new portal enabled advisors, agents, and clients to more easily find and interact with policy and investment information.
 
 In addition, the launch and subsequent releases facilitated the sunset of legacy portals.
 
 **Other achievements during my time at Transamerica include**
 
 * I pitched and guided team-led planning and facilitation of a vision workshop with product, engineering, and design leaders
-* I created and pitched 3 information architecture concepts for advisor annuities view based on 11 jobs-to-be-done (JTBDs) identified during internal research with 5 sales partners; as a result, product partners chose one concept for further exploration
+* I created and pitched 3 information architecture concepts for the advisor annuities view based on 11 jobs-to-be-done (JTBDs) identified during internal research with 5 sales partners; as a result, product partners chose one concept for further exploration

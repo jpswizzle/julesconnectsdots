@@ -1,8 +1,8 @@
 ---
 title: Launching and accelerating UX Research at Driveway
 subtitle: >-
-  My program accelerated research velocity by over 300%, from 1 study every ~2
-  months to ~1.8 studies per month
+  My program tripled research velocity, from 1 study every ~2 months to 7 studies
+  per quarter
 date: 2024-01-30 01:00:00 -0700
 description: >-
   When I joined Driveway shortly after it launched, there was a strong appetite
@@ -31,36 +31,36 @@ I launched a comprehensive UX Research program in 6 months, from the first hire 
 
 The multi-method research program encompassed staffing, tooling, intake, roadmapping, execution standards, and best practices for cross-functional collaboration.
 
-**UX Research at Driveway supported 4 squads in the first 3 months and later informed design decisions for the homepage redesign** (part of the [brand refresh that I also orchestrated](/project/driving-brand-success){: target="_blank" rel="noopener"}).
+**UX Research at Driveway supported 4 pods in the first 3 months and later informed design decisions for the homepage redesign** (part of the [brand refresh that I also orchestrated](/project/driving-brand-success){: target="_blank" rel="noopener"}).
 
-By the end of the 3rd month of the program, **I had accelerated research velocity by 316%**, with a single dedicated researcher conducting ~1.8 studies per month compared to the previous rate of 0.56 studies per month. By procuring dscout, we further increased the research velocity due to use of dscout's Express Missions.
+By the end of the 3rd month of the program, **I had tripled research velocity**, with a single dedicated researcher conducting 7 studies per quarter compared to the previous rate of 1 study every ~2 months. Procuring dscout increased research velocity further through its Express Missions.
 
 #### Value proposition
 
 Driveway, the largest new-car retailer in the U.S., serves the full car ownership lifecycle, all from the convenience of your home.
 
-* Innovation hub within Lithia Motors (NYSE: LAD, currently \#145 on the Fortune 500)
-* Competes with Carvana, CarMax, and Cars.com​​​​​
+* Innovation hub within Lithia Motors (NYSE: LAD, \#145 on the 2022 Fortune 500)
+* Competes with Carvana, CarMax, and Cars.com
 * $28.2B in revenue in 2022
 
 #### Team players
 
-Supporting a distributed US-based team with 8 squads, **my role was Product Design Manager + Design Program Manager**, reporting to the Director of XD.
+Supporting a distributed US-based team with 8 pods, **I served as Product Design Manager + Design Program Manager**, reporting to the Director of XD.
 
 * ~30-member Experience Design (XD) team, including product designers, content designers, 1 design system designer, 1 UX researcher, and 3 product design managers (including me)
 * Built partnerships with Product Managers, Head of Marketing, and Senior Brand Designer
 
 #### Key results
 
-> *The findings from the co-shopping study helped inform feature prioritization and de-prioritization for Account and Shop. – Amy C., UX Researcher*​​​​​​
+> *The findings from the co-shopping study helped inform feature prioritization and de-prioritization for Account and Shop. – Amy C., UX Researcher*
 
-* **Accelerated research velocity by 316%** from 1 study every ~2 months to ~1.8 studies per month through Lean UX and ResearchOps
+* **Tripled research velocity** from 1 study every ~2 months to 7 studies per quarter through Lean UX and ResearchOps
 * Staffed and coached first UX Researcher who was later promoted to lead
 * Procured a new research tool (dscout) based on evaluation of Driveway teams' specific learning needs
 * Studies directly influenced Product and Design decisions that led to marked increases in monthly transaction volume and monthly unique visitors
 * Increased cross-functional alignment and buy-in for research by laying the foundation for research as a team sport, including research planning and prioritization
 
-## The Journey
+## The journey
 
 ### Joining Driveway
 
@@ -85,7 +85,7 @@ I collaborated with my manager, the Director of Experience Design, to define the
 >
 > Currently, we gather data and insights about Driveway customers' goals and expectations via **ad hoc research studies**, with immediate needs addressed on a first-come, first-served basis.
 
-### Speedbumps on the racetrack
+### Speed bumps on the racetrack
 
 Launching a research program at Driveway posed several challenges:
 
@@ -99,7 +99,7 @@ Launching a research program at Driveway posed several challenges:
 
 Formally launch UX Research as a product development function. Steer Product and Design decisions through learning, data, and insights.
 
-## Approach: Program Pillars
+## Approach: program pillars
 
 ![](/images/projects/driveway_approach_01@2x.png)
 
@@ -127,25 +127,23 @@ Over the course of 6 months, I implemented the research program by&nbsp;
 
 ## Program impact
 
-> The findings from the co-shopping study helped inform feature prioritization and de-prioritization for Account and Shop. – Amy C.
-
-Overall, my UX Research program set the course for research maturity Driveway.
+Overall, my UX Research program set the course for research maturity at Driveway.
 
 1. **Successful program liftoff**
-   1. Supported 4 journey teams across the funnel in the first 2 months
+   1. Supported 4 pods across the funnel in the first 3 months
    2. Achieved initial research velocity of 7 studies per quarter (see table below)
 2. **Tool enablement**
    1. Identified that Driveway teams’ learning needs were in the generative discovery realm
    2. Procured dscout, which was better suited to these learning needs
 3. **Durable process + scalable impact**
    1. Laid the groundwork for ongoing research roadmapping and partnership
-   2. Research needs began to be framed from a customer journey perspective, breaking down silos between squads.
+   2. Research needs began to be framed from a customer journey perspective, breaking down silos between pods.
    3. Studies were subsequently run to support multiple journey teams at one time.
 4. **Effectiveness of Lean hypothesis**
    1. UX Research drove the end-to-end process of the Lean UX hypothesis for the Inventory team
    2. UX Researcher involved PM and designers in study planning, analysis, and synthesis
 5. **Cohesive team learning**
-   1. Designers translated insights into specific recommendations that directly translated to design decisions.
+   1. Designers translated insights into specific recommendations that directly shaped design decisions.
    2. Our UX Researcher validated that recommendations were grounded in data and heuristics.
 
 > We saw a **real difference between the impact of ad hoc studies** (based on one Designer’s or PM’s pet theory) **and the impact of findings from studies where we aligned** on learning objectives and a lean UX hypothesis as a team (and collaborated along the way).
@@ -171,7 +169,7 @@ I've summarized the first 3 months of the UXR program efforts in the below table
 #### Research execution and overall partnership
 
 1. **Cross-functional involvement in end-to-end research:**&nbsp;Research directly influenced Product and Design decisions that positively impacted Driveway OKRs as reported in product analytics.
-2. **Achieved and maintained a good momentum.**
+2. **Achieved and maintained good momentum.**
 3. **Laid the foundation for continued research planning and prioritization.** Based on the process I established for inputs to research roadmapping, Amy continued to use participatory formats to evaluate partners’ research needs and prioritize research efforts.
 
 ### What didn’t go so well

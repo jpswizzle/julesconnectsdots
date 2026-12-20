@@ -23,13 +23,13 @@ gallery_images:
 
 ### North star
 
-*Increase Driveway brand recognition and credibility by refreshing the Driveway brand, maturing our Design System, and launching a new home page*
+*Increase Driveway brand recognition and credibility by refreshing the Driveway brand, maturing our Design System, and launching a new homepage*
 
 ### Program overview
 
-**I launched a design system program and orchestrated a comprehensive brand refresh in the span of 6 months,** resulting in the simultaneous launch of a new home page, new brand stylesheet (CSS), and rebranded multi-channel marketing campaign.
+**I launched a design system program and orchestrated a comprehensive brand refresh in the span of 6 months,** resulting in the simultaneous launch of a new homepage, new brand stylesheet (CSS), and rebranded multi-channel marketing campaign.
 
-As the lead on this multi-prong effort, I oversaw and guided the evolution of the design system, planned the first 2 brand releases in partnership with our front-end architect, and coordinated cross-functional planning and execution.
+As the lead on this multipronged effort, I oversaw and guided the evolution of the design system, planned the first 2 brand releases in partnership with our front-end architect, and coordinated cross-functional planning and execution.
 
 #### Value proposition
 
@@ -40,7 +40,7 @@ Driveway, the largest new-car retailer in the U.S., launched in September 2020 a
 
 #### Team players
 
-Supporting a distributed US-based team with 8 squads, **my role was Product Design Manager + Design Program Manager**, reporting to the Director of Experience Design (XD).
+Supporting a distributed US-based team with 8 pods, **I served as Product Design Manager + Design Program Manager**, reporting to the Director of Experience Design (XD).
 
 **I staffed the first dedicated Design System Designer,** Melinda L., without whom this large undertaking would not have been possible.
 
@@ -49,7 +49,7 @@ Supporting a distributed US-based team with 8 squads, **my role was Product Desi
 * 1 Lead Front-end Architect
 * 2 Brand Designers
 * 8 Lead + Senior Product Designers
-* 8 squads
+* 8 pods
 * 6 Product Managers
 * ~4 Delivery Leads
 
@@ -57,17 +57,17 @@ Supporting a distributed US-based team with 8 squads, **my role was Product Desi
 
 * **Driveway's new brand launched on December 1, 2021**
   * Driveway.com, already sporting the new type system, launched with a limited new color palette
-  * The new home page and marketing collateral launched with the full new color palette and new type system
+  * The new homepage and marketing collateral launched with the full new color palette and new type system
 * **Exceeded December 2021** ***transaction volume*** **target by 32%** ([source](https://www.prnewswire.com/news-releases/lithia--driveway-lad-exceeds-december-monthly-driveway-transaction-volume-target-by-32-301454268.html){: target="_blank" rel="noopener"})
 * **Driveway.com reached 1MM monthly unique visitors (MUVs) within 3 months of the brand launch**
 
 {% include post-components/gallery.html columns = 2 full_width = false images = "../images/projects/driveway_2.woah_homepage@2x.png,../images/projects/driveway_2.woah_newCar@2x.png,../images/projects/driveway_2.woah_designSystem-colors-2-col.png,../images/projects/driveway_2.woah_collateral.png," %}
 
-## The Journey
+## The journey
 
 ### **Preparing for brand growth**
 
-In mid 2021, the Driveway Product team observed an uptick in unique page views and expected this trend to grow significantly over the coming months.
+In mid-2021, the Driveway Product team observed an uptick in unique page views and expected this trend to grow significantly over the coming months.
 
 Since Driveway was still new to the automotive eCommerce space, many of these customers would land on the Driveway homepage with limited knowledge of the brand and value proposition.
 
@@ -75,7 +75,7 @@ Since Driveway was still new to the automotive eCommerce space, many of these cu
 
 #### **Driving growth at the speed of brand recognition**
 
-As Product and Design, we determined it’s important that we enable these new users to quickly:
+As Product and Design, we determined it was important to enable these new users to quickly:
 
 * Understand the value of our offering and intuitively flow into the appropriate funnel (buy, sell, or trade-in)
 * Get answers to any questions they may have about the brand or their experience through self-service
@@ -102,7 +102,7 @@ Next came the challenge of applying the brand direction to the UI across all of 
 
 As a handful of product designers explored how best to embody the refreshed visual identity from molecule up to page templates, our Design System Designer began to update type and color styles in Figma.
 
-Working in tandem, the Marketing team and content designers worked to refine the brand voice.
+The Marketing team and content designers worked in tandem to refine the brand voice.
 
 Meanwhile, I prepared to drive collaboration and alignment of design decisions across the XD team.
 
@@ -114,10 +114,10 @@ I organized a weekly Design System Guild to shine the fog lights on the meanderi
 
 The purpose of the guild was twofold:
 
-* Ensure product designer representation and involvement across all 8 squads
+* Ensure product designer representation and involvement across all 8 pods
 * Use the forum to build consensus on design system decisions
 
-The format was a hybrid between show-and-tell and internal creative review, with constructive criticism leading to coalescing choices for visual hierarchy, button styles, drop shadows, etc.
+The format was a hybrid between show-and-tell and internal creative review, with constructive criticism that helped us converge on visual hierarchy, button styles, drop shadows, etc.
 
 {% include post-components/gallery.html columns = 1 full_width = false images = "../images/projects/driveway_2.woah_assets-4.png,../images/projects/driveway_2.woah_assets-1.png,../images/projects/driveway_2.woah_assets-2.png," %}
 
@@ -125,9 +125,9 @@ The format was a hybrid between show-and-tell and internal creative review, with
 
 As designers became increasingly excited about the brand refresh, they started referring to the initiative as ***Brand 2.woah***.
 
-With this excitement bubbling over into standups and PDE ceremonies, product managers and delivery leads began to wonder how their near-term backlogs would be impacted by the brand refresh.
+With this excitement bubbling over into standups and product, design, and engineering (PDE) ceremonies, product managers and delivery leads began to wonder how their near-term backlogs would be impacted by the brand refresh.
 
-**To increase shared understanding and decrease anxiety around the unknowns, I took a multi-prong approach:**
+**To increase shared understanding and decrease anxiety around the unknowns, I took a multipronged approach:**
 
 1. Provided updates during the biweekly sync between lead product designers and the front-end engineers who contributed code to the design system
 2. Documented the initiative's high-level scope, approach, and milestones in Confluence
@@ -139,7 +139,7 @@ With this excitement bubbling over into standups and PDE ceremonies, product man
 
 ### Release planning
 
-The scope of my responsibility in guiding brand refresh quickly expanded from coordinating the XD team and design system efforts to orchestrating cross-functional release planning.
+The scope of my responsibility in guiding the brand refresh quickly expanded from coordinating the XD team and design system efforts to orchestrating cross-functional release planning.
 
 Behind the scenes, I met weekly with the Lead Front-end Architect to collaboratively define the technical scope of the first 2 releases of Brand 2.woah.
 
@@ -148,13 +148,13 @@ Behind the scenes, I met weekly with the Lead Front-end Architect to collaborati
 In our discussions, we covered and aligned on several key considerations:
 
 1. The front-end architecture pertaining to typography and color
-2. Which parts of the affected code were federated versus squad-owned
+2. Which parts of the affected code were federated versus pod-owned
 3. How to communicate the work to PMs, Delivery Leads, and Engineers
 
 From these discussions, we identified 2 key sources of moderate technical complexity:
 
 1. Our code base contained **6 sources** of CSS color styles
-2. Many design system components were **squad-owned**
+2. Many design system components were **pod-owned**
 
 #### Mitigating risk by minimizing complexity
 
@@ -168,9 +168,9 @@ To address the complexity of implementing a new color palette, we decided on 2 s
 Planning for each release involved high-touch cross-functional coordination in the following respects:
 
 * **Design System pressure testing:** Our Design System Designer, Melinda L., led the way with frequent feedback and pressure-testing from lead and senior product designers. She first created the new type and color styles and later methodically updated each design system component in Figma to reflect the new brand.
-* **Designing with the new Figma components:** Designers began to use the new components in their designs. I led an an XD all-hands to explain the objective, constraints, and need to accept some design debt in the process. After fielding questions and concerns, designers got to work—and did amazing work.
+* **Designing with the new Figma components:** Designers began to use the new components in their designs. I led an XD all-hands to explain the objective, constraints, and need to accept some design debt in the process. After fielding questions and concerns, designers got to work—and did amazing work.
 * **Planning the implementation:** Meanwhile, Product Managers and Delivery Leads planned for both the implementation and QA at the story and task levels.
-* **Collaborative QA:** As we prepared for release, at least one designer from each squad owned visual QA and created tickets for the engineers. Those designers paired with engineers as necessary to ensure the desired implementation.
+* **Collaborative QA:** As we prepared for release, at least one designer from each pod owned visual QA and created tickets for the engineers. Those designers paired with engineers as necessary to ensure the desired implementation.
 * **Release readiness:** Last but not least, everyone committed to each release date.
 
 We intentionally planned for the official launch date of *Brand 2.woah* to coincide with the high-visibility launch of a new, in-house search engine and new experience for finding a new car on Driveway.com.
@@ -179,7 +179,7 @@ As the planning intensified, I benefited from the incredibly supportive partners
 
 ### A smooth launch
 
-On December 1, 2021, we released Driveway’s new brand on Driveway.com with the flip of a feature flag. Though I was no longer part of the company, I was invited to silently observe the release, which pushed to \`/main\` without a hitch.
+On December 1, 2021, we released Driveway’s new brand on Driveway.com with the flip of a feature flag. I was invited to silently observe the release, which pushed to production without a hitch.
 
 That same day, Marketing unveiled their new collateral, and the subsequent demand generation campaign included billboards and commercials on both cable TV and YouTube.
 
@@ -189,7 +189,7 @@ That same day, Marketing unveiled their new collateral, and the subsequent deman
 
 #### Design system drove a successful launch
 
-By orchestrating the evolution of the design system and partnering with cross-functional leaders, I ensured that the design system successfully paved the way for implementation of the brand refresh across all of Driveway.com
+By orchestrating the evolution of the design system and partnering with cross-functional leaders, I ensured that the design system successfully paved the way for implementation of the brand refresh across all of Driveway.com.
 
 #### Launch of redesigned homepage
 
@@ -197,7 +197,7 @@ We launched Brand 2.woah's redesigned homepage as the first touchpoint with the 
 
 #### Monthly transaction volume
 
-* **Exceeded December 2021** ***transaction volume*** **target by 32%:** 1650 transaction compared to the expected 1250 ([source](https://www.prnewswire.com/news-releases/lithia--driveway-lad-exceeds-december-monthly-driveway-transaction-volume-target-by-32-301454268.html){: target="_blank" rel="noopener"})
+* **Exceeded December 2021** ***transaction volume*** **target by 32%:** 1,650 transactions compared with the expected 1,250 ([source](https://www.prnewswire.com/news-releases/lithia--driveway-lad-exceeds-december-monthly-driveway-transaction-volume-target-by-32-301454268.html){: target="_blank" rel="noopener"})
 * By end of June 2022, Driveway had reached 4,300 monthly shop and sell transactions ([source](https://investors.lithiadriveway.com/press-releases/l45jh5js08hv6wl640dj){: target="_blank" rel="noopener"})
 
 #### Increase in monthly unique visitors (MUVs)
