@@ -1,3 +1,6 @@
+@use "variables" as *;
+@use "mixins" as *;
+
 // - - - - - - - - - - - - - - - - - -
 
 // Basics
@@ -172,7 +175,7 @@ textarea {
   display: block;
   border: 0;
   border-bottom: 1px solid $border-color;
-  @extend p;
+  // These fields also take on the `p` text styles: see the end of css/style.scss.
 	padding: 12px 0 16px;
 	
 	&:focus {

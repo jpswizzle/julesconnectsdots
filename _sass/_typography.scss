@@ -1,3 +1,6 @@
+@use "variables" as *;
+@use "mixins" as *;
+
 // - - - - - - - - - - - - - - - - - -
 
 // Typography
@@ -111,7 +114,7 @@ h6,
   line-height: $subtitle-lineheight-small;
 
   &--light {
-    @extend .subtitle;
+    // Also takes on the .subtitle styles: see the end of css/style.scss.
     font-weight: $subtitle-weight-regular;
   }
 
