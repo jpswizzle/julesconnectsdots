@@ -16,36 +16,29 @@
 // To switch to the dark style, set $carousel-arrow-bg to $accent-color,
 // $carousel-arrow-icon to $background-color and $carousel-arrow-rest to 0.25.
 //
-// Sizes: the visible circle is 28px on phones and 40px on wider screens.
-// The button itself is the clickable area: 44px on phones and on any touch
-// screen (tablets too), otherwise the same size as the circle.
+// Phones (narrower than 768px) don't show arrows: people swipe, and the dots
+// below each carousel show where they are.
+//
+// Sizes: the visible circle is 40px. The button itself is the clickable area:
+// 44px on touch screens (tablets), otherwise the same size as the circle.
 
 $carousel-arrow-bg: $background-alt-color; // light purple
 $carousel-arrow-icon: $accent-color;
 $carousel-arrow-rest: 0.75;
 
-$carousel-arrow-circle-phone: 28px;
 $carousel-arrow-circle: 40px;
 $carousel-arrow-touch-target: 44px;
 // Distance from the image edge to the visible circle
-$carousel-arrow-inset-phone: 12px;
 $carousel-arrow-inset: 16px;
 
 .owl-carousel {
   position: relative;
 
-  // Phone sizes first, then wider screens
-  --carousel-arrow-circle: #{$carousel-arrow-circle-phone};
-  --carousel-arrow-hit: #{$carousel-arrow-touch-target};
-  --carousel-arrow-inset: #{$carousel-arrow-inset-phone};
+  --carousel-arrow-circle: #{$carousel-arrow-circle};
+  --carousel-arrow-hit: #{$carousel-arrow-circle};
+  --carousel-arrow-inset: #{$carousel-arrow-inset};
 
-  @include mq(tabletp) {
-    --carousel-arrow-circle: #{$carousel-arrow-circle};
-    --carousel-arrow-hit: #{$carousel-arrow-circle};
-    --carousel-arrow-inset: #{$carousel-arrow-inset};
-  }
-
-  // Touch screens wider than a phone (tablets): keep the 44px clickable area
+  // Touch screens (tablets): a 44px clickable area
   @media (pointer: coarse) {
     --carousel-arrow-hit: #{$carousel-arrow-touch-target};
   }
@@ -79,6 +72,11 @@ $carousel-arrow-inset: 16px;
     display: block;
 
     &.disabled {
+      display: none;
+    }
+
+    // Phones: no arrows
+    @media only screen and (max-width: $break-tabletp - 1px) {
       display: none;
     }
 
