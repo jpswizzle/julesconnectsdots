@@ -1,128 +1,117 @@
-# Testing for Breaking Changes in Your Jekyll Portfolio
+# Running and updating the portfolio site
 
-This guide explains how to safely test updates to your Ruby gems in the worktree environment.
+This guide covers the current setup, how to run the site on your Mac, and how to test gem updates safely.
 
-## Why This Worktree is Perfect for Testing
+## Current setup (updated December 2026)
 
-You're currently in a git worktree:
-- **Worktree path:** `/Users/yieldovercome/.claude-worktrees/julesconnectsdots/inspiring-edison`
-- **Main repo:** `/Users/yieldovercome/Documents/_dev-portfolio/project_portfolio/julesconnectsdots`
+- **Ruby:** 4.0.1, installed with rbenv and pinned in `.ruby-version`
+- **Bundler:** 4.1.2
+- **Jekyll:** 4.4.1
+- **Plugins:** jekyll-paginate 1.1.0, jekyll-sitemap 1.4.0, jekyll-toc 0.19.0
+- **Sass:** sass-embedded 1.109.0 (through jekyll-sass-converter 3.1.0)
+- **bigdecimal:** 4.1.4. Ruby stopped including this library automatically in 3.4, and Jekyll's template engine (Liquid 4.0.4) still needs it, so it's listed in the Gemfile.
+- **Lockfile platforms:** Mac (arm64-darwin) and Linux (x86_64-linux), so both your Mac and CloudCannon can install the same gems.
 
-The worktree is isolated, so you can experiment without affecting your main repository.
+**CloudCannon:** In the Site's Build Configuration, set the Ruby version to **4.0.1** yourself. Don't rely on `.ruby-version` alone, because it isn't confirmed that CloudCannon reads it. If Ruby 4.0 ever causes trouble, the fallback is 3.4.8 (change both `.ruby-version` and the CloudCannon setting).
 
-## Step-by-Step Testing Process
+## One-time setup on your Mac
 
-### 1. Backup Your Current Configuration
+Leave the macOS system Ruby (2.6.10) alone. rbenv installs a separate, current Ruby beside it.
 
-Before making any changes, save your current working setup:
+1. Check that Homebrew is installed:
+
+   ```bash
+   brew --version
+   ```
+
+   If that fails, install Homebrew from https://brew.sh first.
+
+2. Install rbenv and ruby-build:
+
+   ```bash
+   brew install rbenv ruby-build
+   ```
+
+3. Make rbenv load in every new Terminal window, then **open a new Terminal window**:
+
+   ```bash
+   echo 'eval "$(rbenv init - zsh)"' >> ~/.zshrc
+   ```
+
+4. Install Ruby 4.0.1. This takes a few minutes:
+
+   ```bash
+   rbenv install 4.0.1
+   ```
+
+5. In the site folder, confirm the version and install Bundler and the site's gems:
+
+   ```bash
+   cd ~/Documents/_dev-portfolio/project_portfolio/julesconnectsdots
+   ruby -v            # should say ruby 4.0.1
+   gem install bundler
+   bundle install
+   ```
+
+## Running the site
 
 ```bash
-cd /Users/yieldovercome/.claude-worktrees/julesconnectsdots/inspiring-edison
-cp Gemfile.lock Gemfile.lock.backup
-```
-
-### 2. Try the Update
-
-To update all gems to their latest compatible versions:
-
-```bash
-bundle update
-```
-
-Or to update a specific gem:
-
-```bash
-bundle update jekyll-sitemap
-```
-
-### 3. Test Your Site
-
-Start the Jekyll server:
-
-```bash
+cd ~/Documents/_dev-portfolio/project_portfolio/julesconnectsdots
 bundle exec jekyll serve
 ```
 
-### 4. Check for Issues
+Open http://localhost:4000. Press Ctrl+C in Terminal to stop the server. If you change `_config.yml`, stop and restart the server to see the change.
 
-Open `http://localhost:4000` in your browser and verify:
+**Expected warnings:** The build prints "DEPRECATION WARNING [import]: Sass @import rules are deprecated". These are only warnings: the site builds fine. They become errors in a future Sass 3.0, so the stylesheets in `css/` and `_sass/` should eventually move from `@import` to `@use`.
 
-- [ ] Site builds without errors in Terminal
-- [ ] Homepage loads correctly
-- [ ] All pages render properly
-- [ ] Blog posts display correctly
-- [ ] Projects section works
-- [ ] Navigation functions
-- [ ] Styles look correct
-- [ ] Images load
+## Testing a gem update
 
-### 5. Decision Time
+Always do updates on a separate branch, never directly on `main`.
 
-#### If Everything Works:
+1. Make a branch and save a copy of the working lockfile:
 
-The updates are safe! Commit the updated `Gemfile.lock`:
+   ```bash
+   git switch -c gem-update
+   cp Gemfile.lock Gemfile.lock.backup
+   ```
 
-```bash
-git add Gemfile.lock
-git commit -m "Update Ruby gems"
-```
+2. Update everything, or one gem at a time:
 
-Then merge your worktree branch into main when ready.
+   ```bash
+   bundle update
+   # or
+   bundle update jekyll-sitemap
+   ```
 
-#### If Something Breaks:
+3. Run the site with `bundle exec jekyll serve` and check http://localhost:4000:
 
-Restore your backup and investigate:
+   - [ ] Site builds without errors in Terminal
+   - [ ] Homepage loads correctly
+   - [ ] About page renders
+   - [ ] Blog page and its pagination work
+   - [ ] All four case studies in Projects look right
+   - [ ] Navigation, styles and images work
+   - [ ] /draft/ pages return "not found" (drafts are private)
 
-```bash
-# Stop the Jekyll server (Ctrl+C)
+4. **If everything works:** delete the backup, commit `Gemfile.lock`, and push the branch so CloudCannon can build it.
 
-# Restore the working version
-mv Gemfile.lock.backup Gemfile.lock
+   ```bash
+   rm Gemfile.lock.backup
+   git add Gemfile.lock
+   git commit -m "Update Ruby gems"
+   ```
 
-# Reinstall the old versions
-bundle install
+5. **If something breaks:** stop the server (Ctrl+C), restore the backup, and reinstall:
 
-# Verify it works again
-bundle exec jekyll serve
-```
-
-### 6. Investigate the Problem (Optional)
-
-If you want to find which gem caused the issue:
-
-```bash
-# See what changed
-git diff Gemfile.lock.backup Gemfile.lock
-
-# Try updating gems one at a time
-bundle update jekyll-sitemap
-bundle exec jekyll serve
-# Test...
-
-bundle update jekyll-toc
-bundle exec jekyll serve
-# Test...
-```
-
-## Common Breaking Changes to Watch For
-
-- **Build errors** - Gem incompatibilities, deprecated features
-- **Missing pages** - Routing or permalink changes
-- **Broken styles** - Sass/CSS processing changes
-- **CloudCannon issues** - CMS integration problems
+   ```bash
+   mv Gemfile.lock.backup Gemfile.lock
+   bundle install
+   bundle exec jekyll serve
+   ```
 
 ## Notes
 
-- Don't run `gem update --system` on old system Ruby (2.6.10)
-- The worktree keeps your experiments separate from production
-- `Gemfile.lock` is what prevents breaking changes in the first place
-- Only update gems when you have a specific reason (security, new features, etc.)
-
-## Your Current Setup (Working)
-
-- Ruby: 2.6.10 (macOS system Ruby)
-- Bundler: 2.3.26
-- Jekyll: 4.3.3
-- Gems locked as of: January 2024
-
-This configuration is stable and working. Only update if necessary.
+- Never run `gem update --system` or `sudo gem install`. Those change the macOS system Ruby.
+- `Gemfile.lock` is what keeps updates from breaking the site. Commit it whenever it changes.
+- Only update gems when you have a reason (security, new features, CloudCannon changes).
+- `_config.yml` sets the drafts collection to `output: false`, so files in `_drafts/` stay in the repo and CloudCannon but aren't published.
