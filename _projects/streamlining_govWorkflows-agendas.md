@@ -98,12 +98,6 @@ Below is a high-level example of my process for designing UI and what the techni
 
 {% include post-components/gallery.html columns = 1 full_width = true images = "../images/projects/peak_iterativeDesign-1@2x.png,../images/projects/peak_iterativeDesign-2@2x.png,../images/projects/peak_iterativeDesign-3@2x.png,../images/projects/peak_iterativeDesign-4@2x.png," %}
 
-### More coming soon
-
-[View more details about the journey on my portfolio archive](https://vault.julesconnectsdots.com/caseStudy01_peak.html){: .inline-link}.
-
-I plan to migrate additional process images in the coming weeks.
-
 ### Rave reviews from colleagues
 
 *All reviews are from spring 2017*
