@@ -21,9 +21,9 @@ gallery_images:
 ---
 ## Synopsis
 
-### North star
+### North star (XD team)
 
-*Formally launch UX Research as a product development function. Steer Product and Design decisions through learning, data, and insights.*
+*Steer Product and Design decisions through learning, data, and insights.*
 
 ### Program overview
 
@@ -97,7 +97,7 @@ Launching a research program at Driveway posed several challenges:
 
 ### My objective
 
-Formally launch UX Research as a product development function. Steer Product and Design decisions through learning, data, and insights.
+Within 6 months, establish UX Research as a formal product development function, with a dedicated researcher, the right research tool, and a shared research roadmap.
 
 ## Approach: program pillars
 
