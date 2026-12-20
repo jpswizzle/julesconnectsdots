@@ -1,0 +1,171 @@
+@use "sass:color";
+@use "variables" as *;
+@use "mixins" as *;
+
+// - - - - - - - - - - - - - - - - - -
+
+// Carousel arrows (home page projects and case study galleries)
+
+// - - - - - - - - - - - - - - - - - -
+
+// Arrow buttons sit on top of the image. The icon is always fully visible;
+// only the circle behind it is see-through until hover.
+//
+// Background rule: a light background (white or light purple) rests at 75%,
+// a dark background rests at 25%. Both fill to 100% on hover.
+// To switch to the dark style, set $carousel-arrow-bg to $accent-color,
+// $carousel-arrow-icon to $background-color and $carousel-arrow-rest to 0.25.
+//
+// Sizes: the visible circle is 28px on phones and 40px on wider screens.
+// The button itself is the clickable area: 44px on phones and on any touch
+// screen (tablets too), otherwise the same size as the circle.
+
+$carousel-arrow-bg: $background-alt-color; // light purple
+$carousel-arrow-icon: $accent-color;
+$carousel-arrow-rest: 0.75;
+
+$carousel-arrow-circle-phone: 28px;
+$carousel-arrow-circle: 40px;
+$carousel-arrow-touch-target: 44px;
+// Distance from the image edge to the visible circle
+$carousel-arrow-inset-phone: 12px;
+$carousel-arrow-inset: 16px;
+
+.owl-carousel {
+  position: relative;
+
+  // Phone sizes first, then wider screens
+  --carousel-arrow-circle: #{$carousel-arrow-circle-phone};
+  --carousel-arrow-hit: #{$carousel-arrow-touch-target};
+  --carousel-arrow-inset: #{$carousel-arrow-inset-phone};
+
+  @include mq(tabletp) {
+    --carousel-arrow-circle: #{$carousel-arrow-circle};
+    --carousel-arrow-hit: #{$carousel-arrow-circle};
+    --carousel-arrow-inset: #{$carousel-arrow-inset};
+  }
+
+  // Touch screens wider than a phone (tablets): keep the 44px clickable area
+  @media (pointer: coarse) {
+    --carousel-arrow-hit: #{$carousel-arrow-touch-target};
+  }
+
+  // Keyboard focus: the carousel the arrow keys control gets an outline
+  &:focus {
+    outline: none;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $accent-color;
+    outline-offset: 4px;
+  }
+
+  // Home page: the dots sit just below the image, so draw the focus frame
+  // on top of the image instead of outside it
+  &.project__images:focus-visible {
+    outline: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      border: 3px solid $accent-color;
+      pointer-events: none;
+    }
+  }
+
+  .owl-nav {
+    display: block;
+
+    &.disabled {
+      display: none;
+    }
+
+    // The button is the clickable area; ::before draws the visible circle
+    button.owl-prev,
+    button.owl-next {
+      position: absolute;
+      // The script sets --carousel-arrow-top to the middle of the carousel's
+      // shortest image, so the arrows don't move as images change.
+      top: var(--carousel-arrow-top, 50%);
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--carousel-arrow-hit);
+      height: var(--carousel-arrow-hit);
+      margin: 0;
+      padding: 0;
+      border: 0;
+      background: none;
+      cursor: pointer;
+      transform: translateY(-50%);
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: var(--carousel-arrow-circle);
+        height: var(--carousel-arrow-circle);
+        border-radius: 50%;
+        background-color: color.change($carousel-arrow-bg, $alpha: $carousel-arrow-rest);
+        box-shadow: 0 1px 4px color.change($text-dark-color, $alpha: 0.2);
+        transform: translate(-50%, -50%);
+        @include transition(background-color 0.2s ease-in-out);
+      }
+
+      svg {
+        position: relative; // above the circle
+        display: block;
+        // Icon height is 45% of the circle; the icon's shape is 320 x 512
+        height: calc(var(--carousel-arrow-circle) * 0.45);
+        width: calc(var(--carousel-arrow-circle) * 0.45 * 0.625);
+        fill: $carousel-arrow-icon;
+      }
+
+      &:hover::before {
+        background-color: $carousel-arrow-bg;
+      }
+
+      &:focus {
+        outline: none;
+      }
+
+      // First or last image of a carousel that doesn't loop: keep the arrow
+      // in place but faded, so nothing moves and the end is clear
+      &.disabled {
+        opacity: 0.35;
+        cursor: default;
+        pointer-events: none;
+      }
+    }
+
+    // Place each button so the visible circle sits the inset from the edge
+    button.owl-prev {
+      left: calc(var(--carousel-arrow-inset) - (var(--carousel-arrow-hit) - var(--carousel-arrow-circle)) / 2);
+
+      svg {
+        margin-left: -2px;
+      }
+    }
+
+    button.owl-next {
+      right: calc(var(--carousel-arrow-inset) - (var(--carousel-arrow-hit) - var(--carousel-arrow-circle)) / 2);
+
+      svg {
+        margin-right: -2px;
+      }
+    }
+  }
+}
+
+// Carousels whose images have different shapes (set by matchCarouselImageHeights
+// in made.js): every image takes the shortest one's shape, and taller images
+// scale down inside it without cropping
+.owl-carousel.carousel--even-heights .owl-item img {
+  aspect-ratio: var(--carousel-image-ratio);
+  height: auto;
+  object-fit: contain;
+}
