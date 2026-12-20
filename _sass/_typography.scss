@@ -1,3 +1,4 @@
+@use "sass:color";
 @use "variables" as *;
 @use "mixins" as *;
 
@@ -121,7 +122,7 @@ h6,
   a {
     font-weight: 500;
     text-decoration: none;
-    text-decoration-color: transparentize($color: $accent-color, $amount: 0.8);
+    text-decoration-color: color.adjust($accent-color, $alpha: -0.8);
   }
 
   @include mq(tabletp) {
