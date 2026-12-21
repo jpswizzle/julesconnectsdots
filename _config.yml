@@ -24,9 +24,18 @@ title: Jules connects dots
 description: >- # this means to ignore newlines until "baseurl:"
   Welcome to the portfolio of Jules Monza!
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. <http://example.com>
+url: "https://julesconnectsdots.com" # the base hostname & protocol for your site; jekyll-sitemap uses it for full URLs
 # twitter_username: jekyllrb
 github_username: jpswizzle
+
+# Repo notes and leftovers that shouldn't be published to the live site.
+# Jekyll still excludes its defaults (Gemfile, node_modules, vendor, etc.).
+exclude:
+  - README_jrm.md
+  - TESTING-UPDATES.md
+  - package.json
+  - yarn.lock
+  - _assets/
 
 # Build settings
 # theme: Made
